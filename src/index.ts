@@ -1,3 +1,6 @@
+import dns from "dns";
+
+dns.setDefaultResultOrder("ipv4first"); 
 import app from "./app.js";
 import { dbConnection } from "./config/db.js";
 const PORT = process.env.PORT || 3000;
