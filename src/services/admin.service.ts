@@ -55,6 +55,7 @@ export const loginAdminModel = async (req: Request, res: Response) => {
 
         return true;
     } catch (error) {
+        console.log("Admin login error", error)
         throw error;
     }
 }
