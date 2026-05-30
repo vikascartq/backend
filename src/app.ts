@@ -10,6 +10,7 @@ import candidateRoutes from "./routes/candidate.routes.js";
 import enquiryRoutes from "./routes/enquiry.routes.js";
 import jobRoutes from "./routes/jobs.routes.js";
 import testimonialRoutes from "./routes/testimonial.routes.js";
+import trendRoutes from "./routes/trend.routes.js";
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -26,6 +27,7 @@ app.use("/api/v1/job", jobRoutes);
 app.use("/api/v1/candidate", candidateRoutes);
 app.use("/api/v1/testimonial", testimonialRoutes);
 app.use("/api/v1/enquiry", enquiryRoutes);
+app.use("/api/v1/trend", trendRoutes);
 
 app.use("/uploads", express.static(path.join(__dirname, "../uploads")));
 export default app;
