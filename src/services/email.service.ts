@@ -2,9 +2,7 @@ import nodemailer from "nodemailer";
 console.log("Email service initialized with user:", process.env.EMAIL_USER);
 console.log("Email service initialized with host:", "gmail.com");
 const transporter = nodemailer.createTransport({
-    host: "smtp.gmail.com",
-    port: 587,
-    secure: false,
+    host: "gmail.com",
     auth: {
         user: process.env.EMAIL_USER,
         pass: process.env.EMAIL_PASS,
