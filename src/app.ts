@@ -22,6 +22,9 @@ app.use(cors({
 }));
 app.use(express.json());
 app.use(cookieParser());
+app.get('/', (req, res) => {
+    res.send("Welcome to Req-King Backend API");
+})
 app.use("/api/v1/admin", adminRoutes);
 app.use("/api/v1/job", jobRoutes);
 app.use("/api/v1/candidate", candidateRoutes);
